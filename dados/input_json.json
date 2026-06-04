@@ -1,0 +1,49 @@
+{
+  "_comentario": "Pórtico plano convencional — 2 pilares + 1 viga. Unidades: mm e kN.",
+
+  "nnodes_per_element": {
+    "nnodes": 4
+  },
+
+  "coord": {
+    "0": { "x":    0, "y":    0, "z": 0 },
+    "1": { "x":    0, "y": 3000, "z": 0 },
+    "2": { "x": 4000, "y": 3000, "z": 0 },
+    "3": { "x": 4000, "y":    0, "z": 0 }
+  },
+
+  "elem": {
+    "0": { "i": 0, "j": 1, "section": 0, "material": 0 },
+    "1": { "i": 1, "j": 2, "section": 1, "material": 0 },
+    "2": { "i": 2, "j": 3, "section": 0, "material": 0 }
+  },
+
+  "supports": {
+    "0": { "node": 0, "x": 0, "y": 0, "tetha": 0 },
+    "1": { "node": 3, "x": 0, "y": 0, "tetha": 0 }
+  },
+
+  "nodal_force": {
+    "0": { "node": 1, "fx":  10, "fy":   0, "mz": 0 },
+    "1": { "node": 1, "fx":   0, "fy": -30, "mz": 0 },
+    "2": { "node": 2, "fx":   0, "fy": -30, "mz": 0 }
+  },
+
+  "material": {
+    "0": { "e": 14, "nu": 0, "alpha": 0 }
+  },
+
+  "section": {
+    "0": { "A": 40000,   "I": 1.333e8 },
+    "1": { "A": 45000,   "I": 3.375e8 }
+  },
+
+  "solver_config": {
+    "method":          1,
+    "tolerance":       1e-6,
+    "type_load":       1,
+    "num_change_inc":  1,
+    "num_increments":  2,
+    "increment_value": 10.0
+  }
+}

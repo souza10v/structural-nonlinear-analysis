@@ -1,0 +1,76 @@
+{
+    "_comentario": "Pórtico plano — 2 pilares + 1 viga. nnodes_per_element=4 → 10 nós no output.",
+    "_node_idx_base0": "Pilar esq [0,4,5,1] | Viga [1,6,7,2] | Pilar dir [2,8,9,3]",
+
+    "0": {
+        "_nome": "pilar_esquerdo",
+        "node_idx": [0, 4, 5, 1],
+        "material": {
+            "kmod1":   0.7,
+            "kmod2":   0.9,
+            "gamma_w": 1.4,
+            "fc0k":    6.0,
+            "ec0m":    1950.0,
+            "beta_c":  0.2,
+            "f_mk":    6.0
+        },
+        "geo": {
+            "caso": "A",
+            "b":    20.0,
+            "h":    20.0,
+            "lx":   300.0,
+            "ly":   300.0,
+            "k_ex": 0.7,
+            "k_ey": 0.7,
+            "k_m":  0.7
+        }
+    },
+
+    "1": {
+        "_nome": "viga",
+        "node_idx": [1, 6, 7, 2],
+        "material": {
+            "kmod1":   0.7,
+            "kmod2":   0.9,
+            "gamma_w": 1.4,
+            "fc0k":    6.0,
+            "ec0m":    1950.0,
+            "beta_c":  0.2,
+            "f_mk":    6.0
+        },
+        "geo": {
+            "caso": "A",
+            "b":    15.0,
+            "h":    30.0,
+            "lx":   400.0,
+            "ly":   400.0,
+            "k_ex": 1.0,
+            "k_ey": 1.0,
+            "k_m":  0.7
+        }
+    },
+
+    "2": {
+        "_nome": "pilar_direito",
+        "node_idx": [2, 8, 9, 3],
+        "material": {
+            "kmod1":   0.7,
+            "kmod2":   0.9,
+            "gamma_w": 1.4,
+            "fc0k":    6.0,
+            "ec0m":    1950.0,
+            "beta_c":  0.2,
+            "f_mk":    6.0
+        },
+        "geo": {
+            "caso": "A",
+            "b":    20.0,
+            "h":    20.0,
+            "lx":   300.0,
+            "ly":   300.0,
+            "k_ex": 0.7,
+            "k_ey": 0.7,
+            "k_m":  0.7
+        }
+    }
+}
